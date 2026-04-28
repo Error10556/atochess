@@ -1,0 +1,894 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="buttonNewGameBlack.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="buttonNewGameBlack.Location" type="System.Drawing.Point, System.Drawing">
+    <value>113, 0</value>
+  </data>
+  <data name="buttonNewGameBlack.Size" type="System.Drawing.Size, System.Drawing">
+    <value>107, 47</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="buttonNewGameBlack.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="buttonNewGameBlack.Text" xml:space="preserve">
+    <value>New game (black)</value>
+  </data>
+  <data name="&gt;&gt;buttonNewGameBlack.Name" xml:space="preserve">
+    <value>buttonNewGameBlack</value>
+  </data>
+  <data name="&gt;&gt;buttonNewGameBlack.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;buttonNewGameBlack.Parent" xml:space="preserve">
+    <value>panelButtons</value>
+  </data>
+  <data name="&gt;&gt;buttonNewGameBlack.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="buttonNewGameWhite.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="buttonNewGameWhite.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="buttonNewGameWhite.Size" type="System.Drawing.Size, System.Drawing">
+    <value>107, 47</value>
+  </data>
+  <data name="buttonNewGameWhite.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="buttonNewGameWhite.Text" xml:space="preserve">
+    <value>New game (white)</value>
+  </data>
+  <data name="&gt;&gt;buttonNewGameWhite.Name" xml:space="preserve">
+    <value>buttonNewGameWhite</value>
+  </data>
+  <data name="&gt;&gt;buttonNewGameWhite.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;buttonNewGameWhite.Parent" xml:space="preserve">
+    <value>panelButtons</value>
+  </data>
+  <data name="&gt;&gt;buttonNewGameWhite.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="buttonFlip.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="buttonFlip.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 53</value>
+  </data>
+  <data name="buttonFlip.Size" type="System.Drawing.Size, System.Drawing">
+    <value>107, 47</value>
+  </data>
+  <data name="buttonFlip.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="buttonFlip.Text" xml:space="preserve">
+    <value>Flip board</value>
+  </data>
+  <data name="&gt;&gt;buttonFlip.Name" xml:space="preserve">
+    <value>buttonFlip</value>
+  </data>
+  <data name="&gt;&gt;buttonFlip.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;buttonFlip.Parent" xml:space="preserve">
+    <value>panelButtons</value>
+  </data>
+  <data name="&gt;&gt;buttonFlip.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="buttonToggleSettings.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="buttonToggleSettings.Location" type="System.Drawing.Point, System.Drawing">
+    <value>113, 53</value>
+  </data>
+  <data name="buttonToggleSettings.Size" type="System.Drawing.Size, System.Drawing">
+    <value>107, 47</value>
+  </data>
+  <data name="buttonToggleSettings.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="buttonToggleSettings.Text" xml:space="preserve">
+    <value>&lt;&lt;&lt;</value>
+  </data>
+  <data name="&gt;&gt;buttonToggleSettings.Name" xml:space="preserve">
+    <value>buttonToggleSettings</value>
+  </data>
+  <data name="&gt;&gt;buttonToggleSettings.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;buttonToggleSettings.Parent" xml:space="preserve">
+    <value>panelButtons</value>
+  </data>
+  <data name="&gt;&gt;buttonToggleSettings.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="lPieceSet.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="lPieceSet.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lPieceSet.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lPieceSet.Location" type="System.Drawing.Point, System.Drawing">
+    <value>781, 12</value>
+  </data>
+  <data name="lPieceSet.Size" type="System.Drawing.Size, System.Drawing">
+    <value>70, 17</value>
+  </data>
+  <data name="lPieceSet.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="lPieceSet.Text" xml:space="preserve">
+    <value>Piece set:</value>
+  </data>
+  <data name="lPieceSet.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;lPieceSet.Name" xml:space="preserve">
+    <value>lPieceSet</value>
+  </data>
+  <data name="&gt;&gt;lPieceSet.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lPieceSet.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;lPieceSet.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="buttonChangePieceSet.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="buttonChangePieceSet.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="buttonChangePieceSet.Location" type="System.Drawing.Point, System.Drawing">
+    <value>784, 32</value>
+  </data>
+  <data name="buttonChangePieceSet.Size" type="System.Drawing.Size, System.Drawing">
+    <value>242, 80</value>
+  </data>
+  <data name="buttonChangePieceSet.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="buttonChangePieceSet.Text" xml:space="preserve">
+    <value>&lt;default&gt;</value>
+  </data>
+  <data name="buttonChangePieceSet.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;buttonChangePieceSet.Name" xml:space="preserve">
+    <value>buttonChangePieceSet</value>
+  </data>
+  <data name="&gt;&gt;buttonChangePieceSet.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;buttonChangePieceSet.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;buttonChangePieceSet.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="panelButtons.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="panelButtons.Location" type="System.Drawing.Point, System.Drawing">
+    <value>536, 12</value>
+  </data>
+  <data name="panelButtons.Size" type="System.Drawing.Size, System.Drawing">
+    <value>220, 100</value>
+  </data>
+  <data name="panelButtons.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;panelButtons.Name" xml:space="preserve">
+    <value>panelButtons</value>
+  </data>
+  <data name="&gt;&gt;panelButtons.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panelButtons.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;panelButtons.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="chessBoardContainer.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left, Right</value>
+  </data>
+  <data name="chessBoardContainer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 12</value>
+  </data>
+  <data name="chessBoardContainer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>518, 670</value>
+  </data>
+  <data name="chessBoardContainer.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;chessBoardContainer.Name" xml:space="preserve">
+    <value>chessBoardContainer</value>
+  </data>
+  <data name="&gt;&gt;chessBoardContainer.Type" xml:space="preserve">
+    <value>ChessBoardGUI.ChessBoardContainer, ChessBoardGUI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;chessBoardContainer.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;chessBoardContainer.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="panelColors.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Right</value>
+  </data>
+  <data name="hsvLight.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="hsvLight.Size" type="System.Drawing.Size, System.Drawing">
+    <value>242, 184</value>
+  </data>
+  <data name="hsvLight.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="hsvLight.Text" xml:space="preserve">
+    <value>Light squares:</value>
+  </data>
+  <data name="&gt;&gt;hsvLight.Name" xml:space="preserve">
+    <value>hsvLight</value>
+  </data>
+  <data name="&gt;&gt;hsvLight.Type" xml:space="preserve">
+    <value>Chess.HSVSliders, Chess, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;hsvLight.Parent" xml:space="preserve">
+    <value>panelColors</value>
+  </data>
+  <data name="&gt;&gt;hsvLight.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="hsvDark.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 190</value>
+  </data>
+  <data name="hsvDark.Size" type="System.Drawing.Size, System.Drawing">
+    <value>242, 184</value>
+  </data>
+  <data name="hsvDark.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="hsvDark.Text" xml:space="preserve">
+    <value>Dark squares:</value>
+  </data>
+  <data name="&gt;&gt;hsvDark.Name" xml:space="preserve">
+    <value>hsvDark</value>
+  </data>
+  <data name="&gt;&gt;hsvDark.Type" xml:space="preserve">
+    <value>Chess.HSVSliders, Chess, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;hsvDark.Parent" xml:space="preserve">
+    <value>panelColors</value>
+  </data>
+  <data name="&gt;&gt;hsvDark.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="hsvHighlight.Location" type="System.Drawing.Point, System.Drawing">
+    <value>248, 0</value>
+  </data>
+  <data name="hsvHighlight.Size" type="System.Drawing.Size, System.Drawing">
+    <value>242, 184</value>
+  </data>
+  <data name="hsvHighlight.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="hsvHighlight.Text" xml:space="preserve">
+    <value>Light highlighted squares:</value>
+  </data>
+  <data name="&gt;&gt;hsvHighlight.Name" xml:space="preserve">
+    <value>hsvHighlight</value>
+  </data>
+  <data name="&gt;&gt;hsvHighlight.Type" xml:space="preserve">
+    <value>Chess.HSVSliders, Chess, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;hsvHighlight.Parent" xml:space="preserve">
+    <value>panelColors</value>
+  </data>
+  <data name="&gt;&gt;hsvHighlight.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="hsvHighdark.Location" type="System.Drawing.Point, System.Drawing">
+    <value>248, 190</value>
+  </data>
+  <data name="hsvHighdark.Size" type="System.Drawing.Size, System.Drawing">
+    <value>242, 184</value>
+  </data>
+  <data name="hsvHighdark.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="hsvHighdark.Text" xml:space="preserve">
+    <value>Dark highlighted squares:</value>
+  </data>
+  <data name="&gt;&gt;hsvHighdark.Name" xml:space="preserve">
+    <value>hsvHighdark</value>
+  </data>
+  <data name="&gt;&gt;hsvHighdark.Type" xml:space="preserve">
+    <value>Chess.HSVSliders, Chess, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;hsvHighdark.Parent" xml:space="preserve">
+    <value>panelColors</value>
+  </data>
+  <data name="&gt;&gt;hsvHighdark.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="hsvLegalMoveColor.Location" type="System.Drawing.Point, System.Drawing">
+    <value>248, 380</value>
+  </data>
+  <data name="hsvLegalMoveColor.Size" type="System.Drawing.Size, System.Drawing">
+    <value>242, 184</value>
+  </data>
+  <data name="hsvLegalMoveColor.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="hsvLegalMoveColor.Text" xml:space="preserve">
+    <value>Legal moves:</value>
+  </data>
+  <data name="&gt;&gt;hsvLegalMoveColor.Name" xml:space="preserve">
+    <value>hsvLegalMoveColor</value>
+  </data>
+  <data name="&gt;&gt;hsvLegalMoveColor.Type" xml:space="preserve">
+    <value>Chess.HSVSliders, Chess, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;hsvLegalMoveColor.Parent" xml:space="preserve">
+    <value>panelColors</value>
+  </data>
+  <data name="&gt;&gt;hsvLegalMoveColor.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="hsvSelection.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 380</value>
+  </data>
+  <data name="hsvSelection.Size" type="System.Drawing.Size, System.Drawing">
+    <value>242, 184</value>
+  </data>
+  <data name="hsvSelection.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="hsvSelection.Text" xml:space="preserve">
+    <value>Selected square:</value>
+  </data>
+  <data name="&gt;&gt;hsvSelection.Name" xml:space="preserve">
+    <value>hsvSelection</value>
+  </data>
+  <data name="&gt;&gt;hsvSelection.Type" xml:space="preserve">
+    <value>Chess.HSVSliders, Chess, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;hsvSelection.Parent" xml:space="preserve">
+    <value>panelColors</value>
+  </data>
+  <data name="&gt;&gt;hsvSelection.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="panelColors.Location" type="System.Drawing.Point, System.Drawing">
+    <value>536, 118</value>
+  </data>
+  <data name="panelColors.Size" type="System.Drawing.Size, System.Drawing">
+    <value>490, 564</value>
+  </data>
+  <data name="panelColors.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="panelColors.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;panelColors.Name" xml:space="preserve">
+    <value>panelColors</value>
+  </data>
+  <data name="&gt;&gt;panelColors.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panelColors.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;panelColors.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="panelGameData.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Right</value>
+  </data>
+  <data name="labelPowered.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Bottom, Left</value>
+  </data>
+  <data name="labelPowered.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="labelPowered.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 544</value>
+  </data>
+  <data name="labelPowered.Size" type="System.Drawing.Size, System.Drawing">
+    <value>195, 17</value>
+  </data>
+  <data name="labelPowered.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="labelPowered.Text" xml:space="preserve">
+    <value>Powered by Ato chess engine</value>
+  </data>
+  <data name="&gt;&gt;labelPowered.Name" xml:space="preserve">
+    <value>labelPowered</value>
+  </data>
+  <data name="&gt;&gt;labelPowered.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;labelPowered.Parent" xml:space="preserve">
+    <value>panelGameData</value>
+  </data>
+  <data name="&gt;&gt;labelPowered.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="depth.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="depth.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 10pt, style=Bold</value>
+  </data>
+  <data name="depth.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="depth.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 204</value>
+  </data>
+  <data name="depth.Size" type="System.Drawing.Size, System.Drawing">
+    <value>17, 17</value>
+  </data>
+  <data name="depth.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="depth.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;depth.Name" xml:space="preserve">
+    <value>depth</value>
+  </data>
+  <data name="&gt;&gt;depth.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;depth.Parent" xml:space="preserve">
+    <value>panelGameData</value>
+  </data>
+  <data name="&gt;&gt;depth.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lDepth.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lDepth.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lDepth.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 187</value>
+  </data>
+  <data name="lDepth.Size" type="System.Drawing.Size, System.Drawing">
+    <value>121, 17</value>
+  </data>
+  <data name="lDepth.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="lDepth.Text" xml:space="preserve">
+    <value>Depth of analysis:</value>
+  </data>
+  <data name="&gt;&gt;lDepth.Name" xml:space="preserve">
+    <value>lDepth</value>
+  </data>
+  <data name="&gt;&gt;lDepth.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lDepth.Parent" xml:space="preserve">
+    <value>panelGameData</value>
+  </data>
+  <data name="&gt;&gt;lDepth.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="eval.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Left, Right</value>
+  </data>
+  <data name="eval.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 280</value>
+  </data>
+  <data name="eval.Size" type="System.Drawing.Size, System.Drawing">
+    <value>214, 27</value>
+  </data>
+  <data name="eval.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="eval.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="eval.TextAlign" type="System.Drawing.ContentAlignment, System.Drawing">
+    <value>MiddleCenter</value>
+  </data>
+  <data name="eval.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;eval.Name" xml:space="preserve">
+    <value>eval</value>
+  </data>
+  <data name="&gt;&gt;eval.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;eval.Parent" xml:space="preserve">
+    <value>panelGameData</value>
+  </data>
+  <data name="&gt;&gt;eval.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="checkShowEval.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="checkShowEval.Location" type="System.Drawing.Point, System.Drawing">
+    <value>9, 256</value>
+  </data>
+  <data name="checkShowEval.Size" type="System.Drawing.Size, System.Drawing">
+    <value>171, 21</value>
+  </data>
+  <data name="checkShowEval.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="checkShowEval.Text" xml:space="preserve">
+    <value>Show evaluation (slow)</value>
+  </data>
+  <data name="&gt;&gt;checkShowEval.Name" xml:space="preserve">
+    <value>checkShowEval</value>
+  </data>
+  <data name="&gt;&gt;checkShowEval.Type" xml:space="preserve">
+    <value>System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;checkShowEval.Parent" xml:space="preserve">
+    <value>panelGameData</value>
+  </data>
+  <data name="&gt;&gt;checkShowEval.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="curStates.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="curStates.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 10pt, style=Bold</value>
+  </data>
+  <data name="curStates.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="curStates.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 153</value>
+  </data>
+  <data name="curStates.Size" type="System.Drawing.Size, System.Drawing">
+    <value>17, 17</value>
+  </data>
+  <data name="curStates.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="curStates.Text" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;curStates.Name" xml:space="preserve">
+    <value>curStates</value>
+  </data>
+  <data name="&gt;&gt;curStates.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;curStates.Parent" xml:space="preserve">
+    <value>panelGameData</value>
+  </data>
+  <data name="&gt;&gt;curStates.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="lCurStates.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lCurStates.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 136</value>
+  </data>
+  <data name="lCurStates.Size" type="System.Drawing.Size, System.Drawing">
+    <value>120, 17</value>
+  </data>
+  <data name="lCurStates.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="lCurStates.Text" xml:space="preserve">
+    <value>Calculated states:</value>
+  </data>
+  <data name="&gt;&gt;lCurStates.Name" xml:space="preserve">
+    <value>lCurStates</value>
+  </data>
+  <data name="&gt;&gt;lCurStates.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lCurStates.Parent" xml:space="preserve">
+    <value>panelGameData</value>
+  </data>
+  <data name="&gt;&gt;lCurStates.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="boxMaxStates.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 95</value>
+  </data>
+  <data name="boxMaxStates.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="boxMaxStates.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="boxMaxStates.Text" xml:space="preserve">
+    <value>1000000</value>
+  </data>
+  <data name="&gt;&gt;boxMaxStates.Name" xml:space="preserve">
+    <value>boxMaxStates</value>
+  </data>
+  <data name="&gt;&gt;boxMaxStates.Type" xml:space="preserve">
+    <value>Chess.IntTextBox, Chess, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;boxMaxStates.Parent" xml:space="preserve">
+    <value>panelGameData</value>
+  </data>
+  <data name="&gt;&gt;boxMaxStates.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="boxMinStates.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 30</value>
+  </data>
+  <data name="boxMinStates.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 23</value>
+  </data>
+  <data name="boxMinStates.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="boxMinStates.Text" xml:space="preserve">
+    <value>400000</value>
+  </data>
+  <data name="&gt;&gt;boxMinStates.Name" xml:space="preserve">
+    <value>boxMinStates</value>
+  </data>
+  <data name="&gt;&gt;boxMinStates.Type" xml:space="preserve">
+    <value>Chess.IntTextBox, Chess, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;boxMinStates.Parent" xml:space="preserve">
+    <value>panelGameData</value>
+  </data>
+  <data name="&gt;&gt;boxMinStates.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="lMaxStates.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lMaxStates.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lMaxStates.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 75</value>
+  </data>
+  <data name="lMaxStates.Size" type="System.Drawing.Size, System.Drawing">
+    <value>109, 17</value>
+  </data>
+  <data name="lMaxStates.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="lMaxStates.Text" xml:space="preserve">
+    <value>Calculation limit:</value>
+  </data>
+  <data name="&gt;&gt;lMaxStates.Name" xml:space="preserve">
+    <value>lMaxStates</value>
+  </data>
+  <data name="&gt;&gt;lMaxStates.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lMaxStates.Parent" xml:space="preserve">
+    <value>panelGameData</value>
+  </data>
+  <data name="&gt;&gt;lMaxStates.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="lMinStates.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lMinStates.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lMinStates.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 10</value>
+  </data>
+  <data name="lMinStates.Size" type="System.Drawing.Size, System.Drawing">
+    <value>145, 17</value>
+  </data>
+  <data name="lMinStates.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lMinStates.Text" xml:space="preserve">
+    <value>Minimum calculations:</value>
+  </data>
+  <data name="&gt;&gt;lMinStates.Name" xml:space="preserve">
+    <value>lMinStates</value>
+  </data>
+  <data name="&gt;&gt;lMinStates.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lMinStates.Parent" xml:space="preserve">
+    <value>panelGameData</value>
+  </data>
+  <data name="&gt;&gt;lMinStates.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="panelGameData.Location" type="System.Drawing.Point, System.Drawing">
+    <value>536, 118</value>
+  </data>
+  <data name="panelGameData.Size" type="System.Drawing.Size, System.Drawing">
+    <value>220, 564</value>
+  </data>
+  <data name="panelGameData.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="&gt;&gt;panelGameData.Name" xml:space="preserve">
+    <value>panelGameData</value>
+  </data>
+  <data name="&gt;&gt;panelGameData.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panelGameData.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;panelGameData.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="dataUpdater.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>1038, 694</value>
+  </data>
+  <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 10pt</value>
+  </data>
+  <data name="$this.MinimumSize" type="System.Drawing.Size, System.Drawing">
+    <value>1054, 733</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Chess</value>
+  </data>
+  <data name="&gt;&gt;dataUpdater.Name" xml:space="preserve">
+    <value>dataUpdater</value>
+  </data>
+  <data name="&gt;&gt;dataUpdater.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Timer, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>FormMain</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+</root>

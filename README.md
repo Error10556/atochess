@@ -15,9 +15,17 @@ endgames.
 
 ## Features
 
-- 3 chess pieces: default, `neo` (from [chess.com]), and `tf` (with Team Fortress 2 mercenaries)
+- 3 chess pieces: default, `neo` (from chess.com), and `tf` (with Team Fortress 2 mercenaries)
 - Controls for evaluation depth and number of states
 - An optional eval bar
 - Custom piece set editor
 
 ## Screenshots
+
+![Setup](screenshots/neo_setup.png)
+
+![Moves](screenshots/neo_move.png)
+
+![Options](screenshots/tf_options.png)
+
+![Editor](screenshots/editor.png)
